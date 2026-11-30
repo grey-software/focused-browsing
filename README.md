@@ -1,5 +1,7 @@
 # Focused Browsing
 
+> **This project is archived as of December 2026 and is no longer maintained.** For the same idea on more sites, with current Chrome and Firefox releases, use [News Feed Eradicator](https://github.com/jordwest/news-feed-eradicator), the extension that inspired this one. The code stays here to read, under its licence.
+
 A browser extension that hides distracting content on LinkedIn and YouTube, letting you use these sites productively without getting pulled into endless scrolling.
 
 ## What it does
